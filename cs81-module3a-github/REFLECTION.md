@@ -10,4 +10,4 @@ Learning the Git workflow and commands. But, I managed to learn them after some 
 It helps manage versions and collaborate with others easily and can be intertwined with integrated development environments.
 
 ## How might this help with larger projects in the future?
-It makes it easier to organize changes and work with a team.
+It makes it easier to organize changes and work with a team. Also, Git will help me manage future programming projects more efficiently. 
